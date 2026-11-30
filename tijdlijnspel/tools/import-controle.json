@@ -1,14 +1,5 @@
 [
   {
-    "deezerId": 3262675101,
-    "titel": "Anxiety",
-    "artiest": "Doechii",
-    "deezerJaar": 2025,
-    "musicbrainzJaar": 2020,
-    "mbid": "c69a34b2-bbff-4b43-a89c-b8f10220c001",
-    "reden": "jaren wijken 5 jaar af"
-  },
-  {
     "deezerId": 3588926901,
     "titel": "Stateside + Zara Larsson",
     "artiest": "PinkPantheress",
@@ -120,15 +111,6 @@
     "deezerId": 3968860621,
     "titel": "Alien",
     "artiest": "Mergui",
-    "deezerJaar": 2026,
-    "musicbrainzJaar": null,
-    "mbid": null,
-    "reden": "niet gevonden op MusicBrainz"
-  },
-  {
-    "deezerId": 4292571182,
-    "titel": "Last Thing You Need (from GTAVI: The Album)",
-    "artiest": "Morgan Wallen",
     "deezerJaar": 2026,
     "musicbrainzJaar": null,
     "mbid": null,
@@ -340,5 +322,122 @@
     "musicbrainzJaar": 2004,
     "mbid": "c2ac12e2-8695-41d0-904d-bb3a15d42c82",
     "reden": "jaren wijken 7 jaar af"
+  },
+  {
+    "deezerId": 640963102,
+    "titel": "Wonderful Christmastime",
+    "artiest": "Paul McCartney",
+    "deezerJaar": 2011,
+    "musicbrainzJaar": 1979,
+    "mbid": "05b4fc6f-d333-4bcd-b919-101871ff5686",
+    "reden": "jaren wijken 32 jaar af"
+  },
+  {
+    "deezerId": 1132604282,
+    "titel": "Merry Christmas Everyone",
+    "artiest": "Shakin' Stevens",
+    "deezerJaar": 1991,
+    "musicbrainzJaar": 1985,
+    "mbid": "e5a31a61-c284-4fa9-85ac-ceb613162005",
+    "reden": "jaren wijken 6 jaar af"
+  },
+  {
+    "deezerId": 3112465311,
+    "titel": "Please Come Home For Christmas",
+    "artiest": "Orquesta Lírica de Barcelona",
+    "deezerJaar": 2024,
+    "musicbrainzJaar": null,
+    "mbid": null,
+    "reden": "niet gevonden op MusicBrainz"
+  },
+  {
+    "deezerId": 3498124201,
+    "titel": "It's Beginning to Look a Lot like Christmas",
+    "artiest": "Michael Bublé",
+    "deezerJaar": 2024,
+    "musicbrainzJaar": 2011,
+    "mbid": "0889ab16-b4bb-44be-8a29-7fb311e75e24",
+    "reden": "jaren wijken 13 jaar af"
+  },
+  {
+    "deezerId": 424000832,
+    "titel": "Driving Home for Christmas",
+    "artiest": "Chris Rea",
+    "deezerJaar": 2010,
+    "musicbrainzJaar": 1988,
+    "mbid": "c5cfafb0-5971-443c-819c-afc6884a40ec",
+    "reden": "jaren wijken 22 jaar af"
+  },
+  {
+    "deezerId": 4342358342,
+    "titel": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "artiest": "Justice",
+    "deezerJaar": 2026,
+    "musicbrainzJaar": null,
+    "mbid": null,
+    "reden": "niet gevonden op MusicBrainz"
+  },
+  {
+    "deezerId": 3262675101,
+    "titel": "Anxiety",
+    "artiest": "Doechii",
+    "deezerJaar": 2025,
+    "musicbrainzJaar": 2020,
+    "mbid": "c69a34b2-bbff-4b43-a89c-b8f10220c001",
+    "reden": "jaren wijken 5 jaar af"
+  },
+  {
+    "deezerId": 4292571182,
+    "titel": "Last Thing You Need (from GTAVI: The Album)",
+    "artiest": "Morgan Wallen",
+    "deezerJaar": 2026,
+    "musicbrainzJaar": null,
+    "mbid": null,
+    "reden": "niet gevonden op MusicBrainz"
+  },
+  {
+    "deezerId": 1149249762,
+    "titel": "All Alone on Christmas",
+    "artiest": "Darlene Love",
+    "deezerJaar": 2020,
+    "musicbrainzJaar": 1992,
+    "mbid": "73152790-10f0-4c90-a15e-ebd9e62736d0",
+    "reden": "jaren wijken 28 jaar af"
+  },
+  {
+    "deezerId": 3253485,
+    "titel": "Little Saint Nick",
+    "artiest": "The Beach Boys",
+    "deezerJaar": 2004,
+    "musicbrainzJaar": 1967,
+    "mbid": "0b7488c0-b3da-4a6d-b5de-2c77f22f9708",
+    "reden": "jaren wijken 37 jaar af"
+  },
+  {
+    "deezerId": 740411,
+    "titel": "2000 Miles",
+    "artiest": "Pretenders",
+    "deezerJaar": 2007,
+    "musicbrainzJaar": 1983,
+    "mbid": "4a58bb75-ddea-44f4-a905-4d4e1367ccda",
+    "reden": "jaren wijken 24 jaar af"
+  },
+  {
+    "deezerId": 1568002692,
+    "titel": "Merry Christmas",
+    "artiest": "Ed Sheeran",
+    "deezerJaar": 2021,
+    "musicbrainzJaar": 2017,
+    "mbid": "452e5192-1d86-4fc0-98fe-67c20057a1a6",
+    "reden": "jaren wijken 4 jaar af"
+  },
+  {
+    "deezerId": 70662090,
+    "titel": "White Christmas",
+    "artiest": "Dean Martin",
+    "deezerJaar": 2013,
+    "musicbrainzJaar": 1966,
+    "mbid": "acaa1945-4de1-47e8-a753-7c7ca76ef3f7",
+    "reden": "jaren wijken 47 jaar af"
   }
 ]
