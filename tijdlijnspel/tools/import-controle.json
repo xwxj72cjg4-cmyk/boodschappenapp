@@ -1,14 +1,5 @@
 [
   {
-    "deezerId": 3588926901,
-    "titel": "Stateside + Zara Larsson",
-    "artiest": "PinkPantheress",
-    "deezerJaar": 2025,
-    "musicbrainzJaar": null,
-    "mbid": null,
-    "reden": "niet gevonden op MusicBrainz"
-  },
-  {
     "deezerId": 2454854845,
     "titel": "Pink Pony Club",
     "artiest": "Chappell Roan",
@@ -324,6 +315,24 @@
     "reden": "jaren wijken 7 jaar af"
   },
   {
+    "deezerId": 4342358342,
+    "titel": "Flower In A Hurricane [From GTAVI: Original Score]",
+    "artiest": "Justice",
+    "deezerJaar": 2026,
+    "musicbrainzJaar": null,
+    "mbid": null,
+    "reden": "niet gevonden op MusicBrainz"
+  },
+  {
+    "deezerId": 4292571182,
+    "titel": "Last Thing You Need (from GTAVI: The Album)",
+    "artiest": "Morgan Wallen",
+    "deezerJaar": 2026,
+    "musicbrainzJaar": null,
+    "mbid": null,
+    "reden": "niet gevonden op MusicBrainz"
+  },
+  {
     "deezerId": 640963102,
     "titel": "Wonderful Christmastime",
     "artiest": "Paul McCartney",
@@ -369,48 +378,12 @@
     "reden": "jaren wijken 22 jaar af"
   },
   {
-    "deezerId": 4342358342,
-    "titel": "Flower In A Hurricane [From GTAVI: Original Score]",
-    "artiest": "Justice",
-    "deezerJaar": 2026,
-    "musicbrainzJaar": null,
-    "mbid": null,
-    "reden": "niet gevonden op MusicBrainz"
-  },
-  {
-    "deezerId": 3262675101,
-    "titel": "Anxiety",
-    "artiest": "Doechii",
-    "deezerJaar": 2025,
-    "musicbrainzJaar": 2020,
-    "mbid": "c69a34b2-bbff-4b43-a89c-b8f10220c001",
-    "reden": "jaren wijken 5 jaar af"
-  },
-  {
-    "deezerId": 4292571182,
-    "titel": "Last Thing You Need (from GTAVI: The Album)",
-    "artiest": "Morgan Wallen",
-    "deezerJaar": 2026,
-    "musicbrainzJaar": null,
-    "mbid": null,
-    "reden": "niet gevonden op MusicBrainz"
-  },
-  {
-    "deezerId": 1149249762,
-    "titel": "All Alone on Christmas",
-    "artiest": "Darlene Love",
-    "deezerJaar": 2020,
-    "musicbrainzJaar": 1992,
-    "mbid": "73152790-10f0-4c90-a15e-ebd9e62736d0",
-    "reden": "jaren wijken 28 jaar af"
-  },
-  {
     "deezerId": 3253485,
     "titel": "Little Saint Nick",
     "artiest": "The Beach Boys",
     "deezerJaar": 2004,
     "musicbrainzJaar": 1967,
-    "mbid": "0b7488c0-b3da-4a6d-b5de-2c77f22f9708",
+    "mbid": "397a4f93-167e-4a73-b5f6-f08b4f0ad2e4",
     "reden": "jaren wijken 37 jaar af"
   },
   {
@@ -423,6 +396,51 @@
     "reden": "jaren wijken 24 jaar af"
   },
   {
+    "deezerId": 537895612,
+    "titel": "Christmas All Over Again",
+    "artiest": "Tom Petty And The Heartbreakers",
+    "deezerJaar": 2018,
+    "musicbrainzJaar": 1992,
+    "mbid": "894ebdbe-a2da-4fc8-9c21-39d074264642",
+    "reden": "jaren wijken 26 jaar af"
+  },
+  {
+    "deezerId": 540501982,
+    "titel": "Christmas Wrapping",
+    "artiest": "The Waitresses",
+    "deezerJaar": 2018,
+    "musicbrainzJaar": 1981,
+    "mbid": "7a80e1c1-1f5c-4f2e-b7cc-751cb9db6c96",
+    "reden": "jaren wijken 37 jaar af"
+  },
+  {
+    "deezerId": 134403698,
+    "titel": "Christmas Time Is Here",
+    "artiest": "Vince Guaraldi Trio",
+    "deezerJaar": 2012,
+    "musicbrainzJaar": 2002,
+    "mbid": "fc1864ce-340a-43ec-87d0-781015e9d50d",
+    "reden": "jaren wijken 10 jaar af"
+  },
+  {
+    "deezerId": 14615458,
+    "titel": "Christmas Eve / Sarajevo 12/24",
+    "artiest": "Trans-Siberian Orchestra",
+    "deezerJaar": 1996,
+    "musicbrainzJaar": 1999,
+    "mbid": "ea546005-c7cd-413b-bf50-c186d9d9e605",
+    "reden": "jaren wijken 3 jaar af"
+  },
+  {
+    "deezerId": 3498124251,
+    "titel": "Holly Jolly Christmas",
+    "artiest": "Michael Bublé",
+    "deezerJaar": 2024,
+    "musicbrainzJaar": 2011,
+    "mbid": "7b6df730-c2ab-4645-b644-945a8e279841",
+    "reden": "jaren wijken 13 jaar af"
+  },
+  {
     "deezerId": 1568002692,
     "titel": "Merry Christmas",
     "artiest": "Ed Sheeran",
@@ -432,12 +450,228 @@
     "reden": "jaren wijken 4 jaar af"
   },
   {
+    "deezerId": 539097942,
+    "titel": "Christmas In The City",
+    "artiest": "Mary J. Blige",
+    "deezerJaar": 2018,
+    "musicbrainzJaar": 1997,
+    "mbid": "3c40f27c-3115-42d6-bb1e-3e514a24b589",
+    "reden": "jaren wijken 21 jaar af"
+  },
+  {
+    "deezerId": 1121639,
+    "titel": "We Wish You A Merry Christmas",
+    "artiest": "Ashanti",
+    "deezerJaar": 2008,
+    "musicbrainzJaar": 2003,
+    "mbid": "d91c4c18-6c3d-4a43-80bc-f32599db4a9f",
+    "reden": "jaren wijken 5 jaar af"
+  },
+  {
+    "deezerId": 2261793,
+    "titel": "Do They Know It's Christmas?",
+    "artiest": "Band Aid",
+    "deezerJaar": 2004,
+    "musicbrainzJaar": 1984,
+    "mbid": "792babf5-f36b-416e-b47a-7291937c7f8b",
+    "reden": "jaren wijken 20 jaar af"
+  },
+  {
+    "deezerId": 675107,
+    "titel": "This Christmas",
+    "artiest": "Donny Hathaway",
+    "deezerJaar": 2007,
+    "musicbrainzJaar": 1987,
+    "mbid": "55aaa018-3bc7-4d29-8df7-c5a22fe299ec",
+    "reden": "jaren wijken 20 jaar af"
+  },
+  {
+    "deezerId": 7163389,
+    "titel": "Happy Xmas (War Is Over)",
+    "artiest": "John Lennon",
+    "deezerJaar": 2010,
+    "musicbrainzJaar": 1989,
+    "mbid": "0be0d5db-452e-43c8-bfe8-dea32e404f2e",
+    "reden": "jaren wijken 21 jaar af"
+  },
+  {
     "deezerId": 70662090,
     "titel": "White Christmas",
     "artiest": "Dean Martin",
     "deezerJaar": 2013,
-    "musicbrainzJaar": 1966,
-    "mbid": "acaa1945-4de1-47e8-a753-7c7ca76ef3f7",
+    "musicbrainzJaar": 1959,
+    "mbid": "42020725-6896-4c2e-9426-1d7b3ef76299",
+    "reden": "jaren wijken 54 jaar af"
+  },
+  {
+    "deezerId": 608695002,
+    "titel": "What Christmas Means To Me",
+    "artiest": "Stevie Wonder",
+    "deezerJaar": 2018,
+    "musicbrainzJaar": 1967,
+    "mbid": "08ae0a43-7af9-42b5-b943-ef31b2ac8fd7",
+    "reden": "jaren wijken 51 jaar af"
+  },
+  {
+    "deezerId": 74663420,
+    "titel": "Merry Christmas Baby",
+    "artiest": "Otis Redding",
+    "deezerJaar": 2013,
+    "musicbrainzJaar": 1968,
+    "mbid": "1daff0cc-c5c4-42ea-970c-03d2dfdf522a",
+    "reden": "jaren wijken 45 jaar af"
+  },
+  {
+    "deezerId": 85213026,
+    "titel": "Winter Wonderland",
+    "artiest": "Jason Mraz",
+    "deezerJaar": 2010,
+    "musicbrainzJaar": 2005,
+    "mbid": "b6ad3a17-2680-4086-a49c-27228ffc4654",
+    "reden": "jaren wijken 5 jaar af"
+  },
+  {
+    "deezerId": 1149249762,
+    "titel": "All Alone on Christmas",
+    "artiest": "Darlene Love",
+    "deezerJaar": 2020,
+    "musicbrainzJaar": 1992,
+    "mbid": "73152790-10f0-4c90-a15e-ebd9e62736d0",
+    "reden": "jaren wijken 28 jaar af"
+  },
+  {
+    "deezerId": 371486881,
+    "titel": "All I Want For Christmas",
+    "artiest": "TLC",
+    "deezerJaar": 2017,
+    "musicbrainzJaar": 1993,
+    "mbid": "26c24c42-c977-41b0-9219-31569ae1474b",
+    "reden": "jaren wijken 24 jaar af"
+  },
+  {
+    "deezerId": 1149249722,
+    "titel": "Christmas (Baby Please Come Home)",
+    "artiest": "Darlene Love",
+    "deezerJaar": 2020,
+    "musicbrainzJaar": 1963,
+    "mbid": "5abe7e5b-2aef-4b12-8a33-f6a02d2dc06f",
+    "reden": "jaren wijken 57 jaar af"
+  },
+  {
+    "deezerId": 584448352,
+    "titel": "A Holly Jolly Christmas",
+    "artiest": "Burl Ives",
+    "deezerJaar": 1998,
+    "musicbrainzJaar": 1964,
+    "mbid": "866dbbb3-f536-45d7-8bea-4077297a859f",
+    "reden": "jaren wijken 34 jaar af"
+  },
+  {
+    "deezerId": 3177871,
+    "titel": "Sleigh Ride",
+    "artiest": "The Ventures",
+    "deezerJaar": 2008,
+    "musicbrainzJaar": 1965,
+    "mbid": "f8520683-7c05-43ac-8f7c-068eecbbc2d0",
+    "reden": "jaren wijken 43 jaar af"
+  },
+  {
+    "deezerId": 110148082,
+    "titel": "The Christmas Waltz",
+    "artiest": "Frank Sinatra",
+    "deezerJaar": 2015,
+    "musicbrainzJaar": 1957,
+    "mbid": "13c6422e-4752-4220-87bc-ce77fc17cdef",
+    "reden": "jaren wijken 58 jaar af"
+  },
+  {
+    "deezerId": 10871465,
+    "titel": "Christmas Without The Creole",
+    "artiest": "Irma Thomas",
+    "deezerJaar": 2008,
+    "musicbrainzJaar": 2004,
+    "mbid": "b8fff327-563a-4efc-bf7f-654753899549",
+    "reden": "jaren wijken 4 jaar af"
+  },
+  {
+    "deezerId": 7675285,
+    "titel": "Pretty Paper",
+    "artiest": "Roy Orbison",
+    "deezerJaar": 2006,
+    "musicbrainzJaar": 1964,
+    "mbid": "b8fe3bae-b386-41bd-930a-b60f0dc8dd8d",
+    "reden": "jaren wijken 42 jaar af"
+  },
+  {
+    "deezerId": 3588926901,
+    "titel": "Stateside + Zara Larsson",
+    "artiest": "PinkPantheress",
+    "deezerJaar": 2025,
+    "musicbrainzJaar": null,
+    "mbid": null,
+    "reden": "niet gevonden op MusicBrainz"
+  },
+  {
+    "deezerId": 610864102,
+    "titel": "Mele Kalikimaka",
+    "artiest": "Bing Crosby",
+    "deezerJaar": 2019,
+    "musicbrainzJaar": 1995,
+    "mbid": "34372ece-9d54-4185-8593-85985251622c",
+    "reden": "jaren wijken 24 jaar af"
+  },
+  {
+    "deezerId": 424598532,
+    "titel": "The Mistletoe And Me",
+    "artiest": "Isaac Hayes",
+    "deezerJaar": 2017,
+    "musicbrainzJaar": 1970,
+    "mbid": "b8cb2719-d29b-4bc0-a04e-95b9c8de024b",
     "reden": "jaren wijken 47 jaar af"
+  },
+  {
+    "deezerId": 60725171,
+    "titel": "Silver And Gold",
+    "artiest": "Burl Ives",
+    "deezerJaar": 1999,
+    "musicbrainzJaar": 1964,
+    "mbid": "edfb4836-42bd-4d1a-8c44-1f27e32059f8",
+    "reden": "jaren wijken 35 jaar af"
+  },
+  {
+    "deezerId": 60868752,
+    "titel": "Every Year, Every Christmas",
+    "artiest": "Luther Vandross",
+    "deezerJaar": 2012,
+    "musicbrainzJaar": 1995,
+    "mbid": "b13c8b83-3f31-4372-b884-55a73ba8029c",
+    "reden": "jaren wijken 17 jaar af"
+  },
+  {
+    "deezerId": 86731603,
+    "titel": "I Saw Mommy Kissing Santa Claus",
+    "artiest": "Jackson 5",
+    "deezerJaar": 2014,
+    "musicbrainzJaar": 1970,
+    "mbid": "be055e97-4d3b-47ce-bf64-e61c910c9884",
+    "reden": "jaren wijken 44 jaar af"
+  },
+  {
+    "deezerId": 60849207,
+    "titel": "The Little Drummer Boy",
+    "artiest": "Bing Crosby",
+    "deezerJaar": 2012,
+    "musicbrainzJaar": 1962,
+    "mbid": "b1e8e7ee-87cb-4a0b-9e26-bb26d9cff9d0",
+    "reden": "jaren wijken 50 jaar af"
+  },
+  {
+    "deezerId": 3262675101,
+    "titel": "Anxiety",
+    "artiest": "Doechii",
+    "deezerJaar": 2025,
+    "musicbrainzJaar": 2020,
+    "mbid": "c69a34b2-bbff-4b43-a89c-b8f10220c001",
+    "reden": "jaren wijken 5 jaar af"
   }
 ]
